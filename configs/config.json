@@ -1,0 +1,14 @@
+{
+  "listen_addr": ":7788",
+  "frame_rate": 20,
+  "redis": {"addr": "127.0.0.1:6379", "password": "", "db": 0},
+  "mongo": {"uri": "mongodb://127.0.0.1:27017", "db": "amongus"},
+  "anticheat": {"speed_threshold": 8.0, "task_min_time": 1.5, "kill_max_range": 2.0, "vision_max_range": 10.0, "report_threshold": 3.0},
+  "skills": [
+    {"id": 1, "name": "SpeedBoost", "cooldown": 25.0, "duration": 5.0, "max_charges": 3, "speed_multiplier": 2.0, "vision_bonus": 0, "shield_count": 0},
+    {"id": 2, "name": "XrayVision", "cooldown": 45.0, "duration": 8.0, "max_charges": 2, "speed_multiplier": 0, "vision_bonus": 5.0, "shield_count": 0},
+    {"id": 3, "name": "Shield",     "cooldown": 60.0, "duration": 0,   "max_charges": 1, "speed_multiplier": 0, "vision_bonus": 0, "shield_count": 1}
+  ],
+  "spectate": {"delay_ms": 10000, "fps": 10},
+  "game_defaults": {"max_players": 10, "impostor_count": 2, "default_map": "Skeld", "spectator_speed": 5.0}
+}
